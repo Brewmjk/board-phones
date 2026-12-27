@@ -3,3 +3,5 @@
 The page phones open after scanning the QR code on a Board tabletop. This is a home experiment. The files here are built from another repository.
 
 The folder `double-agents` is the page for the game Double Agents.
+
+The folder `f1` is the page for a home racing game.
